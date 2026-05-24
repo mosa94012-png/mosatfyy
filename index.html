@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دردشة محمد وأحمد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <!-- الهيدر -->
+        <div class="chat-header">
+            <h2>💬 دردشة ويب</h2>
+            <div class="user-select">
+                <button onclick="setUser('محمد')" id="btn-mohammed">محمد</button>
+                <button onclick="setUser('أحمد')" id="btn-ahmed">أحمد</button>
+            </div>
+        </div>
+
+        <!-- منطقة الرسائل -->
+        <div class="chat-messages" id="messages">
+            <div class="empty-state">👋 اختر اسمك وابدأ الدردشة!</div>
+        </div>
+
+        <!-- منطقة الإدخال -->
+        <div class="chat-input">
+            <input type="text" id="messageInput" placeholder="اكتب رسالتك هنا..." 
+                   onkeypress="if(event.key==='Enter') sendMessage()">
+            <button onclick="sendMessage()">إرسال 📤</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
